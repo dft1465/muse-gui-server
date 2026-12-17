@@ -1,0 +1,1 @@
+Add-Type -AssemblyName System.Windows.Forms; $p=[System.Windows.Forms.Cursor]::Position; [System.Windows.Forms.Cursor]::Position=New-Object System.Drawing.Point(($p.X+1),$p.Y); Start-Sleep -Milliseconds 200; [System.Windows.Forms.Cursor]::Position=$p
